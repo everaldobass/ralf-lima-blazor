@@ -1,0 +1,32 @@
+@page "/lacorepeticao"  
+<PageTitle>Laço de Repetição</PageTitle>
+
+<h1>Laço de Repetição em Blazor</h1>
+
+<p>
+    Em Blazor, você pode usar laços de repetição para renderizar listas de itens dinamicamente na interface do usuário. 
+    O laço mais comum é o <strong>foreach</strong>, que permite iterar sobre coleções como arrays ou listas.
+</p>
+
+<ul>
+    @for(int i = 0; i < itens.Count; i++)
+    {
+        <li>@itens[i]</li>
+    }       
+</ul>
+
+@code {
+    private List<string> itens = new List<string>
+    {
+        "Item 1",
+        "Item 2",
+        "Item 3",
+        "Item 4",
+        "Item 5",
+        "Item 6",
+        "Item 7",
+        "Item 8",   
+        "Item 9",
+        "Item 10"
+    };
+}

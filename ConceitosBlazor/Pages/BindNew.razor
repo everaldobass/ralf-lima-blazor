@@ -1,0 +1,34 @@
+@page "/bindnew"
+
+<PageTitle>BindNew</PageTitle>
+
+<h1>Bind em Blazor</h1>
+
+<p>
+    O data binding em Blazor permite sincronizar dados entre a interface do usuário e o modelo de dados. 
+    Existem dois tipos principais de data binding: one-way (unidirecional) e two-way (bidirecional).
+</p>
+<p> 
+    No one-way binding, os dados fluem do modelo para a interface do usuário. Isso é útil para exibir informações que não precisam ser editadas.        
+</p>
+<p>
+    No two-way binding, os dados fluem tanto do modelo para a interface do usuário quanto da interface do usuário de volta para o modelo. 
+    Isso é útil para formulários onde o usuário pode editar os dados.
+</p>
+<p>     
+    Em Blazor, o two-way binding é implementado usando a diretiva
+    Por exemplo, para vincular um campo de entrada a uma propriedade de string chamada "Nome", você pode usar o seguinte código:
+</p>
+
+<select @bind="_Nome">
+    <option>Selecione um nome</option>
+    <option>Everaldo</option>
+    <option>Ana</option>
+    <option>Carlos</option>
+</select>
+
+<p>Nome selecionado: @_Nome</p>
+
+@code {
+    private string _Nome = "Selecione um nome";
+}

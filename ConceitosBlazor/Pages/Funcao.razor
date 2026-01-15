@@ -1,0 +1,23 @@
+@page "/funcao"
+
+<PageTitle>Função</PageTitle>
+<h1>Exemplo de Função em Blazor</h1>
+
+<p>O resultado da função é: @_resultado</p>
+
+<button class="btn btn-primary" @onclick="@AlterarTexto">Calcular Soma</button>
+
+@code {
+
+    private string _resultado = ".....";
+
+    private void AlterarTexto()
+    {
+        _resultado = "A soma é: "  + Somar(20, 10).ToString();
+    }
+
+    private int Somar(int a, int b)
+    {
+        return a + b;
+    }
+}

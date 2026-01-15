@@ -1,0 +1,30 @@
+@page "/condicional"
+
+<PageTitle>Condicional</PageTitle>
+<h1>Renderização Condicional em Blazor</h1>
+
+<p>
+    A renderização condicional em Blazor permite exibir ou ocultar partes da interface do usuário com base em condições lógicas. 
+    Isso é feito usando diretivas como 
+.</p>
+
+<button class="btn btn-primary" @onclick="() => MostrarMensagem = !MostrarMensagem">
+    @(MostrarMensagem ? "Ocultar Mensagem" : "Mostrar Mensagem")
+</button>
+
+
+@if (MostrarMensagem)
+{
+    <p>Esta é uma mensagem condicional exibida com base no valor da variável <strong>MostrarMensagem</strong>.</p>
+}
+else
+{
+    <p>A mensagem está oculta. Clique no botão acima para exibi-la.</p>
+}
+
+<br/>
+
+@code{
+    private bool MostrarMensagem = false;
+
+}

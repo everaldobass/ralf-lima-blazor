@@ -1,0 +1,24 @@
+@page "/escolha"
+<PageTitle>Escolha</PageTitle>
+
+<h1>Escolha uma Opção</h1>
+
+@switch (_opcaoEscolhida)
+{
+    case "Opção 1":
+        <p>Você escolheu a Opção 1!</p>
+        break;
+    case "Opção 2":
+        <p>Você escolheu a Opção 2!</p>
+        break;
+    case "Opção 3":
+        <p>Você escolheu a Opção 3!</p>
+        break;
+    default:
+        <p>Nenhuma opção escolhida.</p>
+        break;
+}
+
+@code{
+    private string _opcaoEscolhida = "Opção 2";
+}
